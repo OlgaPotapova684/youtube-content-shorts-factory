@@ -1,0 +1,31 @@
+title: Как начать день правильно
+aspect: '9:16'
+fps: 30
+light: true
+viral: true
+motion: zoom
+scenes:
+- text: Проснись и улыбнись!
+  duration_sec: 2
+  background: '#1a1a2e'
+  background_bottom: '#16213e'
+- text: "Немного потянись \n и разбуди тело."
+  duration_sec: 2
+  background: '#0f3460'
+  background_bottom: '#1a1a2e'
+- text: "Приготовь чашечку кофе \n для бодрости."
+  duration_sec: 2
+  background: '#16213e'
+  background_bottom: '#0f3460'
+- text: "Запиши свои мысли \n и планы на день."
+  duration_sec: 2
+  background: '#1a1a2e'
+  background_bottom: '#16213e'
+- text: "Выходи на улицу \n и вдохни свежий воздух!"
+  duration_sec: 2
+  background: '#0f3460'
+  background_bottom: '#1a1a2e'
+- text: Начни свой день правильно!
+  duration_sec: 1.5
+  background: '#16213e'
+  background_bottom: '#0f3460'

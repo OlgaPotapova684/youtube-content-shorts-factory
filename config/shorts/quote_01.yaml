@@ -1,0 +1,15 @@
+# Шорт: одна мысль / цитата
+title: "Одна мысль — фокус"
+aspect: "9:16"
+fps: 30
+
+scenes:
+  - text: "Одна мысль на понедельник"
+    duration_sec: 1.5
+    background: "#2d132c"
+  - text: "Делай меньше,\nно доводи до конца."
+    duration_sec: 3
+    background: "#801336"
+  - text: "Сохрани и попробуй на этой неделе"
+    duration_sec: 1.5
+    background: "#2d132c"

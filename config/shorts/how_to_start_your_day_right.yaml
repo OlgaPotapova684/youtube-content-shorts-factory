@@ -1,0 +1,34 @@
+# 15 sec, 5 scenes × 3s — по промпту "How to Start Your Day Right"
+# Тон: inspiring, calm, motivating. Warm morning, cozy.
+title: "How to Start Your Day Right"
+aspect: "9:16"
+fps: 30
+light: true
+viral: true
+motion: zoom
+
+scenes:
+  - text: "How to Start Your Day Right"
+    duration_sec: 2
+    background: "#2c1810"
+    background_bottom: "#4a2c1a"
+  - text: "Wake up gently.\nSunrise through the curtains."
+    duration_sec: 3
+    background: "#4a2c1a"
+    background_bottom: "#3d2817"
+  - text: "Stretch. Breathe.\nSlow motion, calm."
+    duration_sec: 3
+    background: "#3d2817"
+    background_bottom: "#2c1810"
+  - text: "Coffee or tea.\nSteam in the morning light."
+    duration_sec: 3
+    background: "#2c1810"
+    background_bottom: "#4a2c1a"
+  - text: "One intention for the day.\nWrite it down."
+    duration_sec: 3
+    background: "#4a2c1a"
+    background_bottom: "#3d2817"
+  - text: "Start small.\nStart calm.\nStart your day right."
+    duration_sec: 4
+    background: "#3d2817"
+    background_bottom: "#2c1810"

@@ -1,0 +1,25 @@
+title: Кофейня
+aspect: '9:16'
+fps: 30
+light: true
+viral: true
+scenes:
+- text: 'Осторожно: вызывает желание съесть экран 🤤'
+  duration_sec: 2.5
+  background: '#1a1a2e'
+  image: output/uploads/f94395e6/images/scene_000.jpg
+- text: Ароматный кофе свежей обжарки...
+  duration_sec: 2.5
+  background: '#1a1a2e'
+  image: output/uploads/f94395e6/images/scene_001.jpg
+- text: Лучшее место для начала твоего продуктивного дня
+  duration_sec: 2.5
+  background: '#1a1a2e'
+  image: output/uploads/f94395e6/images/scene_002.jpg
+- text: Ждем тебя на завтрак ежедневно с 8:00. Адрес в профиле 📍
+  duration_sec: 2.5
+  background: '#1a1a2e'
+  image: output/uploads/f94395e6/images/scene_003.jpg
+transition: fade
+transition_duration: 0.5
+music: output/uploads/f94395e6/music.mp3

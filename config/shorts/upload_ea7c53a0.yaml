@@ -1,0 +1,27 @@
+title: Утро_понедельника
+aspect: '9:16'
+fps: 30
+light: true
+viral: false
+scenes:
+- text: ''
+  duration_sec: 2.5
+  background: '#1a1a2e'
+  image: output/uploads/ea7c53a0/images/scene_000.jpg
+- text: ''
+  duration_sec: 2.5
+  background: '#1a1a2e'
+  image: output/uploads/ea7c53a0/images/scene_001.jpg
+- text: ''
+  duration_sec: 2.5
+  background: '#1a1a2e'
+  image: output/uploads/ea7c53a0/images/scene_002.jpg
+- text: ''
+  duration_sec: 2.5
+  background: '#1a1a2e'
+  image: output/uploads/ea7c53a0/images/scene_003.jpg
+- text: ''
+  duration_sec: 2.5
+  background: '#1a1a2e'
+  image: output/uploads/ea7c53a0/images/scene_004.jpg
+music: output/uploads/ea7c53a0/music.mp3

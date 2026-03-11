@@ -1,0 +1,29 @@
+title: Жизнь_прекрасна
+aspect: '9:16'
+fps: 30
+light: true
+viral: true
+scenes:
+- text: Каждый день — это новый шанс!
+  duration_sec: 2.5
+  background: '#1a1a2e'
+  image: output/uploads/da6cf116/images/scene_000.jpg
+- text: Смотри на мир с улыбкой!
+  duration_sec: 2.5
+  background: '#1a1a2e'
+  image: output/uploads/da6cf116/images/scene_001.jpg
+- text: Маленькие радости делают жизнь ярче.
+  duration_sec: 2.5
+  background: '#1a1a2e'
+  image: output/uploads/da6cf116/images/scene_002.jpg
+- text: Счастье — это выбор, сделай его!
+  duration_sec: 2.5
+  background: '#1a1a2e'
+  image: output/uploads/da6cf116/images/scene_003.jpg
+- text: Живи здесь и сейчас, наслаждайся моментом!
+  duration_sec: 2.5
+  background: '#1a1a2e'
+  image: output/uploads/da6cf116/images/scene_004.jpg
+transition: fade
+transition_duration: 0.5
+music: output/uploads/da6cf116/music.mp3

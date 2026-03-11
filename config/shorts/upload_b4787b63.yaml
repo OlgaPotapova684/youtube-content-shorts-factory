@@ -1,0 +1,26 @@
+title: Психолог
+aspect: '9:16'
+fps: 30
+light: true
+viral: true
+text_vertical: bottom
+scenes:
+- text: Чувствуешь тревогу? Сделай это прямо сейчас...
+  duration_sec: 5.0
+  background: '#1a1a2e'
+  image: output/uploads/b4787b63/images/scene_000.jpg
+- text: 'Техника 5-4-3-2-1: Назови 5 предметов, которые видишь'
+  duration_sec: 5.0
+  background: '#1a1a2e'
+  image: output/uploads/b4787b63/images/scene_001.jpg
+- text: Это вернет тебя в состояние "Я в настоящем моменте"
+  duration_sec: 5.0
+  background: '#1a1a2e'
+  image: output/uploads/b4787b63/images/scene_002.jpg
+- text: Подписывайся, здесь о твоем ментальном спокойствии 🌿
+  duration_sec: 5.0
+  background: '#1a1a2e'
+  image: output/uploads/b4787b63/images/scene_003.jpg
+transition: fade
+transition_duration: 0.5
+music: output/uploads/b4787b63/music.mp3

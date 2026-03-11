@@ -1,0 +1,22 @@
+# Настройки API для генерации сценариев и изображений.
+# Меняй под разные платформы и модели при тестах.
+
+# Платформа (для справки)
+platform: "proxyapi.ru"
+
+# Базовый URL OpenAI-совместимого API
+# proxyapi.ru: https://api.proxyapi.ru/openai/v1
+# OpenAI напрямую: https://api.openai.com/v1
+api_base_url: "https://api.proxyapi.ru/openai/v1"
+
+# Имя переменной окружения с API-ключом (значение храни в .env, сюда не вставляй)
+api_key_env: "OPENAI_API_KEY"
+
+# Модель для генерации сценария (текст)
+chat_model: "gpt-4o-mini"
+
+# Модель для генерации изображений к сценам (dall-e-2, dall-e-3 или пусто — без картинок)
+image_model: "dall-e-2"
+
+# Генерировать ли картинки для каждого кадра (true/false). При false — только градиентный фон.
+generate_images: true

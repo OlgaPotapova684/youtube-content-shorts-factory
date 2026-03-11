@@ -1,0 +1,39 @@
+title: Как найти вдохновение?
+aspect: '9:16'
+fps: 30
+light: true
+viral: true
+motion: zoom
+scenes:
+- text: 'Ищешь вдохновение?
+
+    Вот несколько советов!'
+  duration_sec: 2
+  background: '#1a1a2e'
+  background_bottom: '#16213e'
+- text: 1. Прогулка на свежем воздухе
+  duration_sec: 1.5
+  background: '#0f3460'
+  background_bottom: '#1a1a2e'
+- text: 2. Чтение книг и статей
+  duration_sec: 1.5
+  background: '#16213e'
+  background_bottom: '#0f3460'
+- text: 3. Вдохновляющие видео
+  duration_sec: 1.5
+  background: '#1a1a2e'
+  background_bottom: '#16213e'
+- text: 4. Общение с креативными людьми
+  duration_sec: 1.5
+  background: '#0f3460'
+  background_bottom: '#1a1a2e'
+- text: 'Попробуй эти методы,
+
+    найди свое вдохновение!'
+  duration_sec: 2
+  background: '#16213e'
+  background_bottom: '#0f3460'
+- text: Сохрани это видео!
+  duration_sec: 1.5
+  background: '#1a1a2e'
+  background_bottom: '#16213e'

@@ -1,0 +1,24 @@
+title: Ия
+aspect: '9:16'
+fps: 30
+light: true
+viral: true
+text_vertical: center
+scenes:
+- text: Когда ты будешь говорить мне в 15 лет о своих личных границах, я покажу тебе
+    это видео
+  duration_sec: 5.0
+  background: '#1a1a2e'
+  image: output/uploads/90440b8e/images/scene_000.jpg
+- text: Когда ты будешь говорить мне в 15 лет о своих личных границах, я покажу тебе
+    это видео
+  duration_sec: 5.0
+  background: '#1a1a2e'
+  image: output/uploads/90440b8e/images/scene_001.jpg
+- text: Когда ты будешь говорить мне в 15 лет о своих личных границах, я покажу тебе
+    это видео
+  duration_sec: 5.0
+  background: '#1a1a2e'
+  image: output/uploads/90440b8e/images/scene_002.jpg
+transition: fade
+transition_duration: 0.5

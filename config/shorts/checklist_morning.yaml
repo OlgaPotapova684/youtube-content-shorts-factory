@@ -1,0 +1,38 @@
+# Чек-лист: как начать день (вирусный вид)
+# viral: true — контур у текста; motion: zoom — лёгкий зум
+title: "Чек-лист — как начать день"
+aspect: "9:16"
+fps: 30
+light: true
+viral: true
+motion: zoom
+
+scenes:
+  - text: "Как начать день"
+    duration_sec: 1.5
+    background: "#1a1a2e"
+    background_bottom: "#16213e"
+  - text: "1. Подъём без телефона"
+    duration_sec: 1.5
+    background: "#16213e"
+    background_bottom: "#0f3460"
+  - text: "2. Стакан воды"
+    duration_sec: 1.5
+    background: "#0f3460"
+    background_bottom: "#16213e"
+  - text: "3. 5 минут на движение"
+    duration_sec: 1.5
+    background: "#16213e"
+    background_bottom: "#0f3460"
+  - text: "4. Одна главная задача на день"
+    duration_sec: 2
+    background: "#0f3460"
+    background_bottom: "#16213e"
+  - text: "5. Начать с неё в течение часа"
+    duration_sec: 2
+    background: "#16213e"
+    background_bottom: "#0f3460"
+  - text: "Сохрани и попробуй завтра"
+    duration_sec: 1.5
+    background: "#1a1a2e"
+    background_bottom: "#16213e"

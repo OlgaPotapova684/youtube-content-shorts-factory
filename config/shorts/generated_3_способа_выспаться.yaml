@@ -1,0 +1,41 @@
+title: 3 способа выспаться
+aspect: '9:16'
+fps: 30
+light: true
+viral: true
+motion: zoom
+scenes:
+- text: 'Не можешь выспаться?
+
+    Вот три простых совета!'
+  duration_sec: 2
+  background: '#1a1a2e'
+  background_bottom: '#16213e'
+- text: '1. Установи режим сна
+
+    Ложись и вставай в одно и то же время.'
+  duration_sec: 2
+  background: '#0f3460'
+  background_bottom: '#1a1a2e'
+- text: '2. Создай тишину
+
+    Используй беруши или маску для глаз.'
+  duration_sec: 2
+  background: '#16213e'
+  background_bottom: '#0f3460'
+- text: '3. Избегай экранов
+
+    За 1 час до сна отключи гаджеты.'
+  duration_sec: 2
+  background: '#1a1a2e'
+  background_bottom: '#16213e'
+- text: 'Соблюдай эти советы,
+
+    чтобы выспаться!'
+  duration_sec: 2
+  background: '#0f3460'
+  background_bottom: '#1a1a2e'
+- text: Сохрани этот чек-лист!
+  duration_sec: 1.5
+  background: '#16213e'
+  background_bottom: '#0f3460'

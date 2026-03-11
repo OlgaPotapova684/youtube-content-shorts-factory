@@ -1,0 +1,62 @@
+title: Как правильно начать день
+aspect: '9:16'
+fps: 30
+light: true
+viral: true
+motion: zoom
+music: assets/music/alec_koff-blues-ballad-487408.mp3
+scenes:
+- text: 'Пробуждение
+
+    Светит утреннее солнце'
+  duration_sec: 2
+  background: '#1a1a2e'
+  background_bottom: '#16213e'
+  image_prompt: A cozy bedroom with sunlight streaming through the window, soft pillows,
+    a peaceful atmosphere, cinematic.
+  image: output/generated_Как_правильно_начать_день_1773062250/images/scene_000.png
+- text: 'Первый глоток кофе
+
+    Заряд бодрости'
+  duration_sec: 2
+  background: '#1a1a2e'
+  background_bottom: '#16213e'
+  image_prompt: A steaming cup of coffee on a wooden table, morning light illuminating
+    the scene, a notebook and pen beside it.
+  image: output/generated_Как_правильно_начать_день_1773062250/images/scene_001.png
+- text: 'Составь план на день
+
+    Организуй время'
+  duration_sec: 2
+  background: '#1a1a2e'
+  background_bottom: '#16213e'
+  image_prompt: A planner open with a pen on a desk, a cup of coffee nearby, bright
+    morning light, a sense of productivity.
+  image: output/generated_Как_правильно_начать_день_1773062250/images/scene_002.png
+- text: 'Не забывай про зарядку
+
+    Энергия для тела'
+  duration_sec: 2
+  background: '#1a1a2e'
+  background_bottom: '#16213e'
+  image_prompt: A person stretching in a bright room, yoga mat on the floor, a peaceful
+    and invigorating atmosphere.
+  image: output/generated_Как_правильно_начать_день_1773062250/images/scene_003.png
+- text: 'Улыбнись!
+
+    День будет замечательным'
+  duration_sec: 2
+  background: '#1a1a2e'
+  background_bottom: '#16213e'
+  image_prompt: A person smiling in front of a mirror, morning sunlight casting shadows,
+    a cheerful and positive vibe.
+  image: output/generated_Как_правильно_начать_день_1773062250/images/scene_004.png
+- text: 'Сохрани эти советы
+
+    И начни утро правильно!'
+  duration_sec: 2
+  background: '#1a1a2e'
+  background_bottom: '#16213e'
+  image_prompt: A beautiful sunrise over a city skyline, inspiring and uplifting,
+    a sense of new beginnings.
+  image: output/generated_Как_правильно_начать_день_1773062250/images/scene_005.png

@@ -1,0 +1,18 @@
+# Пример шорта: один факт
+title: "Факт дня — пчёлы"
+aspect: "9:16"   # вертикальное для Shorts
+fps: 30
+
+scenes:
+  - text: "Знаете ли вы?"
+    duration_sec: 1.5
+    background: "#1a1a2e"
+  - text: "Пчёлы общаются танцем"
+    duration_sec: 2
+    background: "#16213e"
+  - text: "Круглый танец = еда рядом.\nВосьмёрка = направление и расстояние."
+    duration_sec: 3
+    background: "#0f3460"
+  - text: "Сохрани, чтобы не забыть"
+    duration_sec: 1.5
+    background: "#1a1a2e"
